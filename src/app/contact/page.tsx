@@ -60,19 +60,15 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="bg-[#080B12] text-[#F8FAFC] py-20">
+    <div className="bg-[#080B12] text-[#F8FAFC] py-6 sm:py-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl mb-14 space-y-4">
+        <div className="max-w-2xl mb-6 space-y-2">
           <p className="text-xs font-semibold uppercase tracking-widest text-[#38BDF8]">
             Contact XPERNEX
           </p>
-          <h1 className="text-4xl sm:text-5xl font-bold tracking-tight">
+          <h1 className="text-2xl sm:text-4xl font-bold tracking-tight">
             Let&apos;s Build Something Intelligent.
           </h1>
-          <p className="text-base sm:text-lg text-[#94A3B8]">
-            Tell us about your business workflows, goals, or challenges. We will
-            respond with practical next steps.
-          </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
