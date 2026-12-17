@@ -3,15 +3,25 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X, ArrowRight } from "lucide-react";
+import {
+  Menu,
+  X,
+  ArrowRight,
+  Home,
+  Layers,
+  Bot,
+  Building2,
+  Info,
+  Mail,
+} from "lucide-react";
 
 const navLinks = [
-  { name: "Home", href: "/" },
-  { name: "Solutions", href: "/#solutions" },
-  { name: "Products", href: "/products" },
-  { name: "Industries", href: "/#industries" },
-  { name: "About", href: "/about" },
-  { name: "Contact", href: "/contact" },
+  { name: "Home", href: "/", icon: Home },
+  { name: "Solutions", href: "/#solutions", icon: Layers },
+  { name: "Products", href: "/products", icon: Bot },
+  { name: "Industries", href: "/#industries", icon: Building2 },
+  { name: "About", href: "/about", icon: Info },
+  { name: "Contact", href: "/contact", icon: Mail },
 ];
 
 export default function Navbar() {
@@ -57,15 +67,17 @@ export default function Navbar() {
           <nav className="hidden md:flex items-center gap-1" aria-label="Main Navigation">
             {navLinks.map((link) => {
               const isActive = pathname === link.href;
+              const Icon = link.icon;
               return (
                 <Link
                   key={link.name}
                   href={link.href}
-                  className={`px-3.5 py-2 rounded-lg text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] ${isActive
+                  className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] ${isActive
                       ? "text-[#F8FAFC] bg-[#111827] border border-[rgba(148,163,184,0.16)]"
                       : "text-[#94A3B8] hover:text-[#F8FAFC] hover:bg-white/5"
                     }`}
                 >
+                  <Icon className="w-4 h-4 text-[#38BDF8]" />
                   {link.name}
                 </Link>
               );
@@ -100,16 +112,18 @@ export default function Navbar() {
           <div className="md:hidden mt-4 pb-4 border-t border-[rgba(148,163,184,0.16)] pt-4 space-y-1.5">
             {navLinks.map((link) => {
               const isActive = pathname === link.href;
+              const Icon = link.icon;
               return (
                 <Link
                   key={link.name}
                   href={link.href}
                   onClick={() => setIsOpen(false)}
-                  className={`block px-4 py-2.5 rounded-lg text-base font-medium transition-colors ${isActive
+                  className={`flex items-center gap-2.5 px-4 py-2.5 rounded-lg text-base font-medium transition-colors ${isActive
                       ? "text-[#F8FAFC] bg-[#111827] border border-[rgba(148,163,184,0.16)]"
                       : "text-[#94A3B8] hover:text-[#F8FAFC] hover:bg-white/5"
                     }`}
                 >
+                  <Icon className="w-4 h-4 text-[#38BDF8]" />
                   {link.name}
                 </Link>
               );
