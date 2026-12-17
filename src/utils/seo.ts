@@ -26,7 +26,7 @@ export function getSEOMetadata({
 }: SEOProps): Metadata {
   const url = `${DEFAULT_METADATA.siteUrl}${path}`;
   const displayTitle = title 
-    ? `${title} | Xpernex` 
+    ? `XPERNEX | ${title}` 
     : DEFAULT_METADATA.defaultTitle;
 
   return {
