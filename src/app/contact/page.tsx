@@ -39,24 +39,22 @@ export default function ContactPage() {
     setStatus("submitting");
 
     try {
-      const subject = encodeURIComponent(
-        `[XPERNEX Enquiry] ${formData.service} - ${formData.fullName}`
-      );
-      const body = encodeURIComponent(
-        `Full Name: ${formData.fullName}\n` +
-          `Business Email: ${formData.email}\n` +
-          `Phone: ${formData.phone || "Not provided"}\n` +
-          `Company: ${formData.company || "Not provided"}\n` +
-          `Service Required: ${formData.service}\n\n` +
-          `Project Description:\n${formData.description}`
+      const text = encodeURIComponent(
+        `*New XPERNEX Enquiry*\n` +
+          `*Name:* ${formData.fullName}\n` +
+          `*Email:* ${formData.email}\n` +
+          `*Phone:* ${formData.phone || "Not provided"}\n` +
+          `*Company:* ${formData.company || "Not provided"}\n` +
+          `*Service:* ${formData.service}\n\n` +
+          `*Project Description:*\n${formData.description}`
       );
 
-      window.location.href = `mailto:xpernex@gmail.com?subject=${subject}&body=${body}`;
+      window.open(`https://wa.me/919876467697?text=${text}`, "_blank", "noopener,noreferrer");
       setStatus("success");
     } catch {
       setStatus("error");
       setErrorMessage(
-        "Unable to open your email client. Please email us directly at xpernex@gmail.com or message us on WhatsApp."
+        "Unable to open WhatsApp. Please message us directly at +91 9876467697 or email xpernex@gmail.com."
       );
     }
   };
@@ -238,8 +236,8 @@ export default function ContactPage() {
                 <div className="flex items-start gap-2.5 p-3.5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-sm text-emerald-300">
                   <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" />
                   <span>
-                    Your email draft has been prepared. If your email client did
-                    not open, please email us directly at{" "}
+                    WhatsApp has been opened with your enquiry details. Click
+                    Send in WhatsApp, or email us at{" "}
                     <a href="mailto:xpernex@gmail.com" className="underline">
                       xpernex@gmail.com
                     </a>
@@ -254,7 +252,7 @@ export default function ContactPage() {
                 className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3.5 rounded-xl bg-[#2563EB] hover:bg-[#1D4ED8] disabled:opacity-60 text-white font-semibold text-sm transition-all shadow-lg shadow-[#2563EB]/25"
               >
                 <Send className="w-4 h-4" />
-                {status === "submitting" ? "Preparing..." : "Send Enquiry"}
+                {status === "submitting" ? "Opening WhatsApp..." : "Send Enquiry via WhatsApp"}
               </button>
             </form>
           </div>
