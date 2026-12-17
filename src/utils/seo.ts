@@ -9,10 +9,10 @@ interface SEOProps {
 }
 
 const DEFAULT_METADATA = {
-  siteName: "Xpernex",
-  titleTemplate: "%s | Xpernex - Engineering Tomorrow. Today.",
-  defaultTitle: "Xpernex | Engineering Tomorrow. Today.",
-  defaultDescription: "Xpernex builds world-class AI-powered software, enterprise solutions, cloud networks, and intelligent digital experiences.",
+  siteName: "XPERNEX",
+  titleTemplate: "%s | XPERNEX - Intelligent Technology. Real Business Impact.",
+  defaultTitle: "XPERNEX | Intelligent Technology. Real Business Impact.",
+  defaultDescription: "XPERNEX helps businesses modernize their operations through AI-powered software, intelligent automation, custom applications, and connected digital infrastructure.",
   siteUrl: "https://xpernex.com",
   defaultOgImage: "/og-image.jpg"
 };
@@ -83,19 +83,13 @@ export function getOrgSchemaJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "Xpernex",
+    "name": "XPERNEX",
     "url": "https://xpernex.com",
-    "logo": "https://xpernex.com/logo.png",
-    "sameAs": [
-      "https://twitter.com/xpernex",
-      "https://linkedin.com/company/xpernex",
-      "https://github.com/xpernex"
-    ],
     "contactPoint": {
       "@type": "ContactPoint",
       "telephone": "+91-98764-67697",
       "contactType": "customer service",
-      "email": "hello@xpernex.com",
+      "email": "xpernex@gmail.com",
       "availableLanguage": "English"
     }
   };

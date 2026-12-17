@@ -1,13 +1,19 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Inter, Plus_Jakarta_Sans, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import LenisProvider from "@/components/LenisProvider";
 import { getSEOMetadata, getOrgSchemaJsonLd } from "@/utils/seo";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const inter = Inter({
+  variable: "--font-inter",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+const plusJakarta = Plus_Jakarta_Sans({
+  variable: "--font-plus-jakarta",
   subsets: ["latin"],
   display: "swap",
 });
@@ -19,8 +25,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = getSEOMetadata({
-  title: "Engineering Tomorrow. Today.",
-  description: "Xpernex builds world-class AI-powered software, enterprise solutions, cloud networks, and intelligent digital experiences.",
+  title: "Intelligent Technology. Real Business Impact.",
+  description: "XPERNEX builds intelligent software, AI-powered automation, and connected business systems that help companies simplify operations, engage customers, and scale confidently.",
   path: ""
 });
 
@@ -32,7 +38,7 @@ export default function RootLayout({
   const schema = getOrgSchemaJsonLd();
 
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} dark`}>
+    <html lang="en" className={`${inter.variable} ${plusJakarta.variable} ${geistMono.variable} dark`}>
       <head>
         <script
           type="application/ld+json"
