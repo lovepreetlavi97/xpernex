@@ -26,7 +26,7 @@ const steps = [
 
 export default function HowWeWork() {
   return (
-    <section className="py-24 bg-[#0D1220] border-y border-[rgba(148,163,184,0.16)]">
+    <section className="py-12 lg:py-16 bg-[#0D1220] border-y border-[rgba(148,163,184,0.16)]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-14 space-y-3">
           <p className="text-xs font-semibold uppercase tracking-widest text-[#38BDF8]">

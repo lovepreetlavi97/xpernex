@@ -58,9 +58,14 @@ export default function Navbar() {
             <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-[#2563EB] to-[#38BDF8] flex items-center justify-center shadow-md shadow-[#2563EB]/20 group-hover:shadow-[#38BDF8]/30 transition-shadow">
               <span className="text-white font-bold text-lg tracking-tighter">X</span>
             </div>
-            <span className="text-xl font-bold tracking-tight text-[#F8FAFC]">
-              XPERNEX
-            </span>
+            <div className="flex flex-col">
+              <span className="text-lg font-bold tracking-tight text-[#F8FAFC] leading-none">
+                XPERNEX
+              </span>
+              <span className="text-[10px] font-medium text-[#38BDF8] tracking-wide mt-0.5">
+                Intelligent Technology
+              </span>
+            </div>
           </Link>
 
           {/* Desktop Navigation */}

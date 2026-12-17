@@ -15,7 +15,7 @@ import {
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden bg-[#080B12] pt-12 pb-20 lg:pt-20 lg:pb-28">
+    <section className="relative overflow-hidden bg-[#080B12] pt-8 pb-12 lg:pt-12 lg:pb-16">
       {/* Subtle Background Grid & Restrained Lighting */}
       <div className="absolute inset-0 grid-overlay opacity-40 pointer-events-none" />
       <div

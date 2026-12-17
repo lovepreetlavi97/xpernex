@@ -48,7 +48,7 @@ const pillars = [
 
 export default function WhyXpernex() {
   return (
-    <section className="py-24 bg-[#080B12]">
+    <section className="py-12 lg:py-16 bg-[#080B12]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-14 space-y-3">
           <p className="text-xs font-semibold uppercase tracking-widest text-[#38BDF8]">

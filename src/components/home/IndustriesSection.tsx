@@ -46,7 +46,7 @@ const industries = [
 
 export default function IndustriesSection() {
   return (
-    <section id="industries" className="py-24 bg-[#080B12] scroll-mt-24">
+    <section id="industries" className="py-12 lg:py-16 bg-[#080B12] scroll-mt-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-14 space-y-3">
           <p className="text-xs font-semibold uppercase tracking-widest text-[#38BDF8]">
