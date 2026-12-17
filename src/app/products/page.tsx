@@ -108,7 +108,7 @@ const products = [
 export default function ProductsPage() {
   return (
     <div className="bg-[#080B12] text-[#F8FAFC]">
-      <section className="py-20 border-b border-[rgba(148,163,184,0.16)]">
+      <section className="py-8 sm:py-10 border-b border-[rgba(148,163,184,0.16)]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
           <p className="text-xs font-semibold uppercase tracking-widest text-[#38BDF8]">
             XPERNEX Products
@@ -123,7 +123,7 @@ export default function ProductsPage() {
         </div>
       </section>
 
-      <section className="py-20">
+      <section className="py-10 sm:py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           {products.map((product) => {
             const Icon = product.icon;

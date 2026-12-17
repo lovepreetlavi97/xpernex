@@ -48,7 +48,7 @@ export default function RootLayout({
       <body className="font-sans bg-brand-dark text-white min-h-screen flex flex-col antialiased">
         <LenisProvider>
           <Navbar />
-          <main className="flex-grow pt-24">
+          <main className="flex-grow pt-20">
             {children}
           </main>
           <Footer />
