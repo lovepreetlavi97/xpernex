@@ -90,9 +90,19 @@ export default function Hero() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.15 }}
-            className="lg:col-span-6"
+            className="lg:col-span-6 relative"
           >
-            <div className="relative rounded-2xl bg-[#0D1220] border border-[rgba(148,163,184,0.16)] p-4 sm:p-6 shadow-2xl shadow-black/50">
+            {/* Futuristic Ambient Halo */}
+            <div
+              className="absolute -inset-1 rounded-3xl opacity-35 blur-xl pointer-events-none"
+              style={{
+                background:
+                  "linear-gradient(135deg, rgba(37,99,235,0.45), rgba(56,189,248,0.25), rgba(37,99,235,0.1))",
+              }}
+            />
+            <div className="relative rounded-2xl bg-[#0D1220]/90 backdrop-blur-2xl border border-[#38BDF8]/25 p-4 sm:p-6 shadow-[0_0_50px_rgba(37,99,235,0.18)] overflow-hidden">
+              {/* Top Light Beam */}
+              <div className="absolute top-0 left-1/4 right-1/4 h-px bg-gradient-to-r from-transparent via-[#38BDF8] to-transparent opacity-80" />
               {/* Top Window Bar */}
               <div className="flex items-center justify-between pb-4 mb-4 border-b border-[rgba(148,163,184,0.16)]">
                 <div className="flex items-center gap-2">
@@ -103,7 +113,8 @@ export default function Hero() {
                     xpernex-ecosystem-demo
                   </span>
                 </div>
-                <span className="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-[#2563EB]/15 text-[#60A5FA] border border-[#2563EB]/30">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-[#2563EB]/15 text-[#60A5FA] border border-[#38BDF8]/30">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#38BDF8] animate-pulse" />
                   Interactive Preview
                 </span>
               </div>
